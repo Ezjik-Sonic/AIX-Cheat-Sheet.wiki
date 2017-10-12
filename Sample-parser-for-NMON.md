@@ -1,6 +1,7 @@
 Простой парсер для NMON файлов собранных с систем AIX. 
 
-
+Для работы парсера сбор NMON должен осуществляться со следущими опциями `-y SCPU=on -y PCPU=on  -s 60 -ydays_file=1 -a 7 -yoverwrite=1 -o /var/nmon/ -T -V -P -M -N -^ -L -A -w 4 -l 150 -I 0.1 -d `  
+Ссылка на парсер - [NMON parser](https://github.com/Ezjik-Sonic/NMON-pars)
 
 
 Вывод данных по партициям, выводит потребление CPU,LPAR,MEM,Pbuf,DISKSERV
